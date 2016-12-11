@@ -13,3 +13,5 @@ puts()
 #hello world 
 とりあえずconsole 出力
 ruby -e 'print "Hello World\n"'
+
+#create file & run it 
