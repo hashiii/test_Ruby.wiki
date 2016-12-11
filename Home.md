@@ -4,3 +4,8 @@ Welcome to the test_Ruby wiki!
 #Data Types:
 ３つのデータ型があるよ。
 numbers, booleans (which can be true or false), and strings (words or phrases like "I'm learning Ruby!").
+
+#log
+大切な大切な出力は
+puts()
+で良さそう。
