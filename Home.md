@@ -9,3 +9,7 @@ numbers, booleans (which can be true or false), and strings (words or phrases li
 大切な大切な出力は
 puts()
 で良さそう。
+
+#hello world 
+とりあえずconsole 出力
+ruby -e 'print "Hello World\n"'
