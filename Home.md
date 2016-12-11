@@ -15,3 +15,5 @@ puts()
 ruby -e 'print "Hello World\n"'
 
 #create file & run it 
+vim hello.rb
+ruby hello.rb
