@@ -22,3 +22,6 @@ ruby hello.rb
 obj.each{|whatis?|
 //it is virable
 }
+
+#def?
+define !
