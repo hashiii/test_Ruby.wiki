@@ -17,3 +17,8 @@ ruby -e 'print "Hello World\n"'
 #create file & run it 
 vim hello.rb
 ruby hello.rb
+
+#obj.each{|whatis?|
+obj.each{|whatis?|
+//it is virable
+}
